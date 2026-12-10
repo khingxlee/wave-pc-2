@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wave</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app">
+    <header class="titlebar" dir="ltr">
+      <div class="brand"><img src="assets/logo-small.png" width="28" height="28" alt=""><span>Wave</span></div>
+      <div class="search" id="search-wrap"><span class="s-ico" id="search-ico"></span><input id="search" type="text" spellcheck="false" autocomplete="off"><button id="search-clear" class="s-x ib" type="button"></button></div>
+      <div class="tb-fill"></div>
+    </header>
+    <div class="shell">
+      <nav id="nav"></nav>
+      <main id="view"></main>
+    </div>
+    <footer id="dock" class="dock hidden"></footer>
+    <section id="player" class="pane" aria-hidden="true"></section>
+    <section id="lyrics" class="pane" aria-hidden="true"></section>
+    <div id="drop" class="drop hidden"></div>
+  </div>
+  <div id="overlay"></div>
+  <div id="toasts"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

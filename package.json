@@ -1,0 +1,15 @@
+{
+  "name": "wave",
+  "version": "7.1.0",
+  "private": true,
+  "description": "Wave - your music, your speed (Windows)",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "test": "node tests/dsp.test.js"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

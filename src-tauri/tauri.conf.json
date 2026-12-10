@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Wave",
+  "version": "7.1.0",
+  "identifier": "com.khingxlee.wave.desktop",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Wave",
+        "width": 1240,
+        "height": 800,
+        "minWidth": 640,
+        "minHeight": 480,
+        "useHttpsScheme": true,
+        "backgroundColor": "#0E0F26",
+        "dragDropEnabled": true,
+        "visible": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico", "icons/icon.png"],
+    "publisher": "Wave",
+    "shortDescription": "Wave - your music, your speed",
+    "fileAssociations": [
+      { "ext": ["mp3"], "name": "MP3 audio", "role": "Viewer" },
+      { "ext": ["flac"], "name": "FLAC audio", "role": "Viewer" },
+      { "ext": ["wav"], "name": "WAV audio", "role": "Viewer" },
+      { "ext": ["ogg", "opus"], "name": "Ogg audio", "role": "Viewer" },
+      { "ext": ["m4a", "aac"], "name": "AAC audio", "role": "Viewer" }
+    ],
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper" },
+      "nsis": {
+        "installMode": "currentUser",
+        "compression": "lzma",
+        "installerIcon": "icons/icon.ico",
+        "languages": ["English"]
+      }
+    }
+  }
+}
